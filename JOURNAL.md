@@ -23,11 +23,11 @@
 
 **1h**
 
-1 Nov: Components & Schematic
+1 Nov: Components & Schematic 
 
-For this project, I decided to create a small gaming console similar to the Switch to play the only dinosaur game. I plan to add more games later, but for now this will do.
+For this project, I decided to create a small gaming console similar to the Switch to play the only dinosaur game. I plan to add more games later, but for now this will do. 
 
-Designing the Schematic:
+Designing the Schematic: 
 The Switch 2 has 2 sides, each with an analog stick and 4 buttons. I think that 8 buttons and 2 sticks are a bit overkill for any game that will ever grace this device, so i will do one side; I don't know, but i think it's now much more similar to arcade game controllers. This is my current vision
 
 ![image](https://halflife.hackclub-assets.com/sessions/si7oUujLPcQATsL6MYHnfHND9xDBNL6K/0c405013238f9f8246391701fce337b217d638293760f268c8ca52413c7987b9.png)
@@ -48,7 +48,7 @@ Oops, looks like I forgot to add the joystick module, so I added it real quick a
 **5h**
 
 Nov 2: PCB
-
+ 
 I made some changes to the motor circuit. I will swap the N-channel MOSFET, which requires 1 voltage of at least 5v to work properly. I didn't know this since i copied the circuit from a YouTube tutorial that used Arduino instead of ESP-32. I watched another tutorial that fully explains the circuit and how to set it up. This tutorial uses a transistor instead of the MOSFET,
 
 https://www.youtube.com/watch?v=mgwWh6gVGCo
@@ -57,11 +57,11 @@ I couldn't find the transistor used in the tutorial, but I ended up using the 2N
 
 ![image](https://halflife.hackclub-assets.com/sessions/si7oUujLPcQATsL6MYHnfHND9xDBNL6K/133ef56fd3bfd468931c3b49c0c9a8268b9d3d59023d27bfcdd431b89534622c.png)
 
-I placed all the components and organized them to resemble a console. The joystick module will stick out of the PCB, mainly to save costs since there is no point in making it part of the PCB.
+I placed all the components and organized them to resemble a console. The joystick module will stick out of the PCB, mainly to save costs since there is no point in making it part of the PCB. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/si7oUujLPcQATsL6MYHnfHND9xDBNL6K/78add66e67449677f50b838b46a8bc2586aeec2fe42399462ffd6bfc50a8f9a7.png)
 
-The PCB after some routing, This time I want to make the routing as clean as possible.
+The PCB after some routing, This time I want to make the routing as clean as possible. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/si7oUujLPcQATsL6MYHnfHND9xDBNL6K/74ad57e0445fa66631a976286216cd07b046e940a9981cf479529b7c3dd5b20e.png)
 
