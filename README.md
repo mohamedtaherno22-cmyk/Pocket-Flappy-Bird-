@@ -3,7 +3,7 @@
 A small DIY handheld console inspired by the classic Google Chrome Dinosaur game!. I thought it would be fun to make a dedicated console for the game and i also plan to add other games in the future.
 
 
-## ✨ Features
+## Features
 
 Here's what I'm planning to include:
 
